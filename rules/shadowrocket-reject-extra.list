@@ -1,6 +1,6 @@
 # 描述: 只含通配符/关键字的部分
-# 更新时间: 2026-11-28 10:34:48 (UTC+8)
-# 规则数量: 935
+# 更新时间: 2026-11-29 09:10:15 (UTC+8)
+# 规则数量: 929
 # 用法: Shadowrocket: RULE-SET,<本文件URL>,REJECT
 DOMAIN-KEYWORD,.24log.
 DOMAIN-KEYWORD,.aan.amazon.
@@ -220,7 +220,6 @@ DOMAIN-WILDCARD,*.gtlpa*.com
 DOMAIN-WILDCARD,*.guanggao*.*
 DOMAIN-WILDCARD,*.hads*s.com
 DOMAIN-WILDCARD,*.hba*.hepsiburada.com
-DOMAIN-WILDCARD,*.hhba0*kdh.com
 DOMAIN-WILDCARD,*.hn-ping*.hashnode.com
 DOMAIN-WILDCARD,*.host*.carl-ras.dk
 DOMAIN-WILDCARD,*.host*.ncoi.nl
@@ -437,9 +436,7 @@ DOMAIN-WILDCARD,*.weblogger-wss.cool*cloud.com
 DOMAIN-WILDCARD,*.widgets.*.webengage.com
 DOMAIN-WILDCARD,*.wslog-global-dual.cool*cloud.com
 DOMAIN-WILDCARD,*.www.xxmh*.com
-DOMAIN-WILDCARD,*.xdyn0*jy.com
 DOMAIN-WILDCARD,*.xlog*-*.tiktokv.com
-DOMAIN-WILDCARD,*.xscp0*xq.com
 DOMAIN-WILDCARD,*.xy-*pcdn.msstatic.com
 DOMAIN-WILDCARD,*.ya*.dwstatic.com
 DOMAIN-WILDCARD,*.yhsfsdv*.com
@@ -682,7 +679,6 @@ DOMAIN-WILDCARD,guanggao*.*
 DOMAIN-WILDCARD,guanggao.*
 DOMAIN-WILDCARD,hads*s.com
 DOMAIN-WILDCARD,hba*.hepsiburada.com
-DOMAIN-WILDCARD,hhba0*kdh.com
 DOMAIN-WILDCARD,hn-ping*.hashnode.com
 DOMAIN-WILDCARD,host*.carl-ras.dk
 DOMAIN-WILDCARD,host*.ncoi.nl
@@ -916,11 +912,9 @@ DOMAIN-WILDCARD,widgets.*.webengage.com
 DOMAIN-WILDCARD,wlmonitor.*
 DOMAIN-WILDCARD,wslog-global-dual.cool*cloud.com
 DOMAIN-WILDCARD,www.xxmh*.com
-DOMAIN-WILDCARD,xdyn0*jy.com
 DOMAIN-WILDCARD,xlog*-*.tiktokv.com
 DOMAIN-WILDCARD,xn--wxtr9fwyxk9c.*
 DOMAIN-WILDCARD,xn--xhq9mt12cf5v.*
-DOMAIN-WILDCARD,xscp0*xq.com
 DOMAIN-WILDCARD,xy-*pcdn.msstatic.com
 DOMAIN-WILDCARD,ya*.dwstatic.com
 DOMAIN-WILDCARD,yhsfsdv*.com
