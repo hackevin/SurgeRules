@@ -477,6 +477,13 @@ payload:
   - DOMAIN,yumao.puata.info
   - DOMAIN,ad.12306.cn
 
+  # ===== 火山 ======
+  - DOMAIN,tobapplog.volceapplog.com
+  - DOMAIN,toblog.volceapplog.com
+
+  # ===== spotify =====
+  - DOMAIN,aet.spotify.com
+
   # ################ 十、观察区（来源或用途未确认，或有误伤风险，默认不生效）################
   # DOMAIN,lf-rc1.yhgfb-cn-static.com
   # 疑似业务接口
