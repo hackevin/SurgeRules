@@ -1,6 +1,6 @@
 # 描述: domain 规则集表达不了的部分(通配符/关键字/正则)，与 mihomo-reject.yaml 搭配使用
-# 更新时间: 2026-11-29 09:10:15 (UTC+8)
-# 规则数量: 929
+# 更新时间: 2026-12-12 18:29:14 (UTC+8)
+# 规则数量: 931
 # 用法: mihomo rule-providers: behavior: classical
 payload:
   - 'DOMAIN-KEYWORD,.24log.'
@@ -431,6 +431,7 @@ payload:
   - 'DOMAIN-WILDCARD,*.util-*.simply-hentai.com'
   - 'DOMAIN-WILDCARD,*.v*-ad.video.yximgs.com'
   - 'DOMAIN-WILDCARD,*.v*.denakop.com'
+  - 'DOMAIN-WILDCARD,*.vitals-prod-*.run.app'
   - 'DOMAIN-WILDCARD,*.vs*.gzcu.u3.ucweb.com'
   - 'DOMAIN-WILDCARD,*.w*.*skwai.com'
   - 'DOMAIN-WILDCARD,*.weblogger-wss.cool*cloud.com'
@@ -904,6 +905,7 @@ payload:
   - 'DOMAIN-WILDCARD,v*.denakop.com'
   - 'DOMAIN-WILDCARD,valentine.xhamster.*'
   - 'DOMAIN-WILDCARD,vente-unique.*'
+  - 'DOMAIN-WILDCARD,vitals-prod-*.run.app'
   - 'DOMAIN-WILDCARD,vs*.gzcu.u3.ucweb.com'
   - 'DOMAIN-WILDCARD,w*.*skwai.com'
   - 'DOMAIN-WILDCARD,web-stat.*'
