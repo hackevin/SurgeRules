@@ -1,6 +1,6 @@
 # 描述: domain 规则集表达不了的部分(通配符/关键字/正则)，与 mihomo-reject.yaml 搭配使用
-# 更新时间: 2026-12-12 18:29:14 (UTC+8)
-# 规则数量: 931
+# 更新时间: 2026-12-18 07:29:20 (UTC+8)
+# 规则数量: 933
 # 用法: mihomo rule-providers: behavior: classical
 payload:
   - 'DOMAIN-KEYWORD,.24log.'
@@ -142,6 +142,7 @@ payload:
   - 'DOMAIN-WILDCARD,*.browser-intake-*-datadoghq.com'
   - 'DOMAIN-WILDCARD,*.c*hit.zerkalo.io'
   - 'DOMAIN-WILDCARD,*.cas.*.criteo.com'
+  - 'DOMAIN-WILDCARD,*.ccm*.hamburg-magazin.de'
   - 'DOMAIN-WILDCARD,*.cdn-*.gravityfield.ai'
   - 'DOMAIN-WILDCARD,*.cdn-adn-*.rayjump.com'
   - 'DOMAIN-WILDCARD,*.ce-global-track-*.amazonaws.com'
@@ -595,6 +596,7 @@ payload:
   - 'DOMAIN-WILDCARD,browser-intake-*-datadoghq.com'
   - 'DOMAIN-WILDCARD,c*hit.zerkalo.io'
   - 'DOMAIN-WILDCARD,cas.*.criteo.com'
+  - 'DOMAIN-WILDCARD,ccm*.hamburg-magazin.de'
   - 'DOMAIN-WILDCARD,cdn-*.gravityfield.ai'
   - 'DOMAIN-WILDCARD,cdn-adn-*.rayjump.com'
   - 'DOMAIN-WILDCARD,ce-global-track-*.amazonaws.com'
