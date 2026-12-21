@@ -1,6 +1,6 @@
 # ============================================================
 # 名称: reject-drop
-# 更新: 2026-11-18
+# 更新: 2026-12-21 15:25 (UTC+8)
 # 类型: classical / REJECT-DROP
 # 说明: 后台日志、监控、遥测、推送长连接等会被拒绝后反复重连的域名，
 #       用丢弃让对方等超时，降低重试频率。
@@ -59,6 +59,17 @@ payload:
   - DOMAIN-WILDCARD,apm*.volces.com
   - DOMAIN-REGEX,^ads.-normal\.zijieapi\.com$
   - DOMAIN-REGEX,^ib?\.snssdk\.com$
+
+  # ===== 番茄 / 红果模块并入（日志、风控、路由配置、IM 长连接）=====
+  # 番茄登录 / 加载异常时先查 tnc 和 security-lq
+  - DOMAIN,i-lq.snssdk.com
+  - DOMAIN,is.snssdk.com
+  - DOMAIN,mcs.snssdk.com
+  - DOMAIN,security-lq.snssdk.com
+  - DOMAIN-WILDCARD,tnc*-*.snssdk.com
+  - DOMAIN,dig.bdurl.net
+  # 环信 IM 长连接
+  - DOMAIN,msync-im1-vip6-std.easemob.com
 
   # ===== 通用日志 / 监控前缀 =====
   - DOMAIN-WILDCARD,applog.*
