@@ -1,6 +1,6 @@
 # ============================================================
 # 名称: reject
-# 更新: 2026-11-18
+# 更新: 2026-12-21 15:30 (UTC+8)
 # 类型: classical / REJECT
 # 说明: 广告联盟、广告平台、海外归因/分析 SDK、各厂商广告域名，
 #       请求秒失败，避免开屏和信息流卡在超时上。
@@ -23,6 +23,13 @@ payload:
   #- IP-CIDR,112.253.54.119/32,no-resolve
   #- IP-CIDR,112.253.54.120/32,no-resolve
   #- IP-CIDR,112.253.55.119/32,no-resolve
+  # 番茄 / 红果模块自带，用途未核实
+  - IP-CIDR,49.71.37.101/32,no-resolve
+  - IP-CIDR,117.71.105.23/32,no-resolve
+  - IP-CIDR,218.94.207.205/32,no-resolve
+  - IP-CIDR,117.92.229.188/32,no-resolve
+  - IP-CIDR,101.36.166.16/32,no-resolve
+  - IP-CIDR,180.96.2.114/32,no-resolve
 
   # ################ 二、通用规则（通配符 / 关键字）################
   # ===== 通用通配符 =====
@@ -254,6 +261,13 @@ payload:
   - DOMAIN,api16-access-ttp.tiktokpangle.us
   - DOMAIN,sf16-static.i18n-pglstatp.com
 
+  # ===== 番茄小说 / 红果短剧 =====
+  # 开屏、信息流、视频广告
+  - DOMAIN,activity-ag.awemeughun.com
+  - DOMAIN,sf3-ttcdn-tos.pstatp.com
+  - DOMAIN-REGEX,novelapp\.ixigua\.com$
+  - DOMAIN-REGEX,default\.ixigua\.com$
+
   # ===== 腾讯系 =====
   - DOMAIN-SUFFIX,bugly.qq.com
   - DOMAIN-SUFFIX,e.qq.com
@@ -264,6 +278,8 @@ payload:
   - DOMAIN-WILDCARD,oth.*.mdt.qq.com
   - DOMAIN,adsmind.apdcdn.tc.qq.com
   - DOMAIN,aegis.qq.com
+  - DOMAIN,api.iegadp.qq.com
+  - DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net
   - DOMAIN,badjs.weixinbridge.com
   - DOMAIN,btrace.qq.com
   - DOMAIN,btrace.video.qq.com
@@ -500,6 +516,9 @@ payload:
   # DOMAIN-SUFFIX,af-sdk.com
   # DOMAIN-SUFFIX,gio.ren
   # DOMAIN-SUFFIX,51ping.com
+  # 番茄模块自带，可能承载字节系网页静态资源
+  # DOMAIN-SUFFIX,byteorge.com
+  # DOMAIN-SUFFIX,bytegoofy.com
 
   # ---- 从生效区撤下的条目（有误杀风险，需要时再启用）----
   # DOMAIN,i.snssdk.com   (字节系核心业务接口)
