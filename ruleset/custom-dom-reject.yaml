@@ -1,5 +1,5 @@
 # Custom DNS reject domain rules for Mihomo
-# 更新: 2026-11-18
+# 更新: 2026-12-21 15:35 (UTC+8)
 # 说明: 用于 nameserver-policy 的 DNS 层拒绝域名（behavior: domain / format: yaml）。
 #       内容 = custom-reject 里能用 domain 表达的部分 + 少量只在 DNS 层拦的广告域名。
 #       不含 custom-reject-drop 里的日志 / 监控 / 遥测 / 推送域名：
@@ -185,6 +185,7 @@ payload:
   - 'a.apkpures.xyz'
   - 'a.opoxv.com'
   - 'abtest.alibaba.com'
+  - 'activity-ag.awemeughun.com'
   - 'ad.mobile.sec.samsung.com'
   - 'ad.partner.gifshow.com'
   - 'ada.baidu.com'
@@ -198,12 +199,6 @@ payload:
   - 'ads-img-bak.xhscdn.com'
   - 'ads-video-al.xhscdn.com'
   - 'ads.cup.com.cn'
-  - 'ads3-normal-lq.zijieapi.com'
-  - 'ads3-normal.zijieapi.com'
-  - 'ads5-normal-hj.zijieapi.com'
-  - 'ads5-normal-lf.zijieapi.com'
-  - 'ads5-normal-lq.zijieapi.com'
-  - 'ads5-normal.zijieapi.com'
   - 'adsfs.heytapimage.com'
   - 'adsfs.oppomobile.com'
   - 'adsmind.apdcdn.tc.qq.com'
@@ -220,8 +215,10 @@ payload:
   - 'amdc.alipay.com'
   - 'amdc.alipay.com.cn'
   - 'amdc.m.taobao.com'
+  - 'apd-pcdnwxlogin.teg.tencent-cloud.net'
   - 'api-access.pangolin-sdk-toutiao1.com'
   - 'api.e.kuaishou.com'
+  - 'api.iegadp.qq.com'
   - 'api.installer.xiaomi.com'
   - 'api.sec.miui.com'
   - 'api.uca.cloud.unity3d.com'
@@ -292,7 +289,6 @@ payload:
   - 'dc.vivo.com.cn'
   - 'dcs.heytapmobi.com'
   - 'deviceconfig.pandabus.cc'
-  - 'dig.bdurl.net'
   - 'dig.zjurl.cn'
   - 'dlswbr.baidu.com'
   - 'dns.jd.com'
@@ -300,7 +296,6 @@ payload:
   - 'dns.weixin.qq.com'
   - 'dualstack-logs.amap.com'
   - 'easytomessage.com'
-  - 'ecmb.bdimg.com'
   - 'edu.ssp.qq.com'
   - 'err.ifengcloud.ifeng.com'
   - 'etl-xlmc-ssl.sandai.net'
@@ -328,7 +323,6 @@ payload:
   - 'h-adashx.ut.taobao.com'
   - 'h.app.coc.10086.cn'
   - 'h.trace.qq.com'
-  - 'h2tcbox.baidu.com'
   - 'healthdata.dbankcloud.cn'
   - 'hectorstatic.baidu.com'
   - 'hm.baidu.com'
@@ -395,6 +389,7 @@ payload:
   - 'otheve.beacon.qq.com'
   - 'p.ssp.qq.com'
   - 'p3-ad-sign.byteimg.com'
+  - 'p6-ad-sign.byteimg.com'
   - 'p66-ad.adkwai.com'
   - 'p9-ad-sign.byteimg.com'
   - 'pcvcr.cdn.mgtv.com'
@@ -419,6 +414,7 @@ payload:
   - 'sensors.umetrip.com.cn'
   - 'sentry.d.xiaomi.net'
   - 'sf16-static.i18n-pglstatp.com'
+  - 'sf3-ttcdn-tos.pstatp.com'
   - 'sgm-w.jd.com'
   - 'sia.internet.apps.samsung.com'
   - 'sjarvis.taobao.com'
@@ -461,6 +457,7 @@ payload:
   - 'ureca.samsungapps.com'
   - 'us.l.qq.com'
   - 'v6-api-c.dutils.com'
+  - 'v6-novelapp.ixigua.com'
   - 'val.atm.youku.com'
   - 'video.market.xiaomi.com'
   - 'w3-reporting.reddit.com'
@@ -479,8 +476,6 @@ payload:
   - 'ad.12306.cn'
   - 'sp1.baidu.com'
   - 'nadvideo2.baidu.com'
-  - 'i.snssdk.com'
-  - 'ib.snssdk.com'
 
   # ---- 撤下的条目（有误杀风险或用途未确认，需要时再启用）----
   # '+.datadoghq.com'                       会拦掉 Datadog 控制台和 API
