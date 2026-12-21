@@ -1,5 +1,7 @@
 #!name=番茄小说+红果短剧 去广告
 #!desc=番茄小说+红果短剧 去广告
+#!category=去广告
+
 [Rule]
 DOMAIN,p6-ad-sign.byteimg.com,REJECT
 DOMAIN,p9-ad-sign.byteimg.com,REJECT
