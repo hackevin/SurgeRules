@@ -1,8 +1,8 @@
 # =========================================================
 # AI Core Ruleset
-# Updated: 2026-11-19
+# Updated: 2026-12-22 16:46 (UTC+8)
 # Description: Main and API domains of AI services (OpenAI, Anthropic,
-#              Gemini, Grok, Microsoft Copilot, GitHub Copilot, MiniMax overseas)
+#              Gemini, Antigravity, Grok, Microsoft Copilot, GitHub Copilot, MiniMax overseas)
 # =========================================================
 
 payload:
@@ -54,6 +54,31 @@ payload:
 - DOMAIN-SUFFIX,geller-pa.googleapis.com
 - DOMAIN-SUFFIX,waa-pa.googleapis.com
 - DOMAIN-SUFFIX,jnn-pa.googleapis.com
+
+# ---------- Antigravity / Cloud Code ----------
+- DOMAIN-SUFFIX,antigravity.google
+- DOMAIN-SUFFIX,antigravity.google.com
+- DOMAIN-SUFFIX,antigravity-unleash.goog
+- DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
+- DOMAIN-SUFFIX,cloudcode-pa.sandbox.googleapis.com
+- DOMAIN,antigravity.googleapis.com
+- DOMAIN,antigravity-pa.googleapis.com
+- DOMAIN,daily-cloudcode-pa.googleapis.com
+- DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+- DOMAIN,cloudaicompanion.googleapis.com
+- DOMAIN,aicode.googleapis.com
+- DOMAIN,businessaicode.googleapis.com
+- DOMAIN,feedback-pa.googleapis.com
+
+- DOMAIN-REGEX,^([a-z0-9-]+-)?aiplatform\.googleapis\.com$
+
+# ---------- Google login chain (shared with other Google services) ----------
+- DOMAIN,accounts.google.com
+- DOMAIN,oauth2.googleapis.com
+- DOMAIN,www.googleapis.com
+- DOMAIN,apis.google.com
+- DOMAIN,play.googleapis.com
+- DOMAIN,lh3.googleusercontent.com
 
 # ---------- Grok / xAI ----------
 - DOMAIN-SUFFIX,x.ai
