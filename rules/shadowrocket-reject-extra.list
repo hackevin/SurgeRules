@@ -1,6 +1,6 @@
 # 描述: 只含通配符/关键字的部分
-# 更新时间: 2026-12-18 07:29:20 (UTC+8)
-# 规则数量: 933
+# 更新时间: 2026-12-29 10:52:32 (UTC+8)
+# 规则数量: 931
 # 用法: Shadowrocket: RULE-SET,<本文件URL>,REJECT
 DOMAIN-KEYWORD,.24log.
 DOMAIN-KEYWORD,.aan.amazon.
@@ -56,7 +56,6 @@ DOMAIN-WILDCARD,*.adm*.autoimg.cn
 DOMAIN-WILDCARD,*.admarvel*.*
 DOMAIN-WILDCARD,*.admaster*.*
 DOMAIN-WILDCARD,*.admicro*.vcmedia.vn
-DOMAIN-WILDCARD,*.admob-app-id-*.firebaseio.com
 DOMAIN-WILDCARD,*.ads*-adnow.com
 DOMAIN-WILDCARD,*.ads*-normal*.zijieapi.com
 DOMAIN-WILDCARD,*.ads*-normal-*.zijieapi.com
@@ -496,7 +495,6 @@ DOMAIN-WILDCARD,admarvel.*
 DOMAIN-WILDCARD,admaster*.*
 DOMAIN-WILDCARD,admaster.*
 DOMAIN-WILDCARD,admicro*.vcmedia.vn
-DOMAIN-WILDCARD,admob-app-id-*.firebaseio.com
 DOMAIN-WILDCARD,admob.*
 DOMAIN-WILDCARD,ads*-adnow.com
 DOMAIN-WILDCARD,ads*-normal*.zijieapi.com
