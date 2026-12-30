@@ -1,19 +1,28 @@
 # ============================================================
 # 名称: custom-reject
+# 更新: 2026-12-29
 # 类型: REJECT
 # 说明: 广告联盟、广告平台、海外归因/分析 SDK、厂商广告域名
 # 适用: Surge / Shadowrocket
 # ============================================================
 
-# ################ 一、通用规则（正则 / 关键字）################
-# ===== 通用通配正则（替代 DOMAIN-WILDCARD）=====
+# ################ 一、IP 直连（绕过 DNS）################
+IP-CIDR,49.71.37.101/32,no-resolve
+IP-CIDR,117.71.105.23/32,no-resolve
+IP-CIDR,218.94.207.205/32,no-resolve
+IP-CIDR,117.92.229.188/32,no-resolve
+IP-CIDR,101.36.166.16/32,no-resolve
+IP-CIDR,180.96.2.114/32,no-resolve
+
+# ################ 二、通用规则（通配符 / 关键字）################
+# ===== 通用通配 =====
 DOMAIN-REGEX,^ads\..+$
 DOMAIN-REGEX,^adservice\..+$
 DOMAIN-REGEX,^beacon\..+$
 DOMAIN-REGEX,^.+\.beacon\..+$
 DOMAIN-REGEX,^beacon-.*$
 
-# ===== 通用前缀通配正则（httpdns / 配置下发）=====
+# ===== 通用前缀通配（httpdns / 配置下发）=====
 DOMAIN-REGEX,^amdc\..+$
 DOMAIN-REGEX,^cfgc\..+$
 DOMAIN-REGEX,^h-adashx\.ut\..+$
@@ -38,7 +47,7 @@ DOMAIN-KEYWORD,pingfore
 DOMAIN-KEYWORD,socdm
 DOMAIN-KEYWORD,wlmonitor
 
-# ===== 品牌关键字（覆盖各后缀和 CDN 变体）=====
+# ===== 品牌关键字 =====
 DOMAIN-KEYWORD,applovin
 DOMAIN-KEYWORD,appsflyer
 DOMAIN-KEYWORD,clevertap
@@ -53,7 +62,7 @@ DOMAIN-KEYWORD,taboola
 DOMAIN-KEYWORD,talkingdata
 DOMAIN-KEYWORD,tapjoy
 
-# ################ 二、通用 SDK / 统计（国内）################
+# ################ 三、通用 SDK / 统计（国内）################
 DOMAIN-SUFFIX,51.la
 DOMAIN-SUFFIX,cnzz.com
 DOMAIN-SUFFIX,growingio.com
@@ -63,12 +72,11 @@ DOMAIN-SUFFIX,sensorsdata.cn
 DOMAIN-SUFFIX,tdsdk.cn
 DOMAIN-SUFFIX,umsns.com
 DOMAIN-SUFFIX,umtrack.com
-# 设备指纹 / 风控（App 出现登录 / 发帖 / 支付异常时先查这组）
 DOMAIN-SUFFIX,fingerprintjs.com
 DOMAIN-SUFFIX,ishumei.com
 DOMAIN-SUFFIX,shuzilm.cn
 
-# ################ 三、广告联盟 / 广告平台 ################
+# ################ 四、广告联盟 / 广告平台 ################
 # ===== 移动广告联盟 =====
 DOMAIN-SUFFIX,ad-survey.com
 DOMAIN-SUFFIX,aiclk.com
@@ -115,7 +123,7 @@ DOMAIN-SUFFIX,exdynsrv.com
 DOMAIN-SUFFIX,magsrv.com
 DOMAIN-SUFFIX,pemsrv.com
 
-# ################ 四、游戏广告 SDK ################
+# ################ 五、游戏广告 SDK ################
 DOMAIN-SUFFIX,adcolony.com
 DOMAIN-SUFFIX,applvn.com
 DOMAIN-SUFFIX,bidmachine.io
@@ -135,7 +143,7 @@ DOMAIN,api.uca.cloud.unity3d.com
 DOMAIN,cdp.cloud.unity3d.com
 DOMAIN,config.uca.cloud.unity3d.com
 
-# ################ 五、海外归因 / 分析 / 崩溃上报 ################
+# ################ 六、海外归因 / 分析 / 崩溃上报 ################
 # ===== 归因 =====
 DOMAIN-SUFFIX,adjust.com
 DOMAIN-SUFFIX,adjust.io
@@ -176,7 +184,7 @@ DOMAIN-SUFFIX,scorecardresearch.com
 # ===== Reddit =====
 DOMAIN-REGEX,^.*-reporting\.reddit\.com$
 
-# ################ 六、Google 广告 / 统计 / 崩溃上报 ################
+# ################ 七、Google 广告 / 统计 / 崩溃上报 ################
 DOMAIN-SUFFIX,2mdn.net
 DOMAIN-SUFFIX,admob.com
 DOMAIN-SUFFIX,adsense.com
@@ -197,7 +205,7 @@ DOMAIN-REGEX,^ogads-.*\.clients.*\.google\.com$
 DOMAIN-REGEX,^beacons[0-5]?\.gcp?\.gvt2\.com$
 DOMAIN-REGEX,^beacons?[0-5]?\.gvt2\.com$
 
-# ################ 七、各厂商 / 应用 ################
+# ################ 八、各厂商 / 应用 ################
 # ===== 字节系 =====
 DOMAIN-KEYWORD,pangolin-sdk-toutiao
 DOMAIN-SUFFIX,pangle.io
@@ -211,6 +219,12 @@ DOMAIN,api16-access-ttp-b.tiktokpangle.us
 DOMAIN,api16-access-ttp.tiktokpangle.us
 DOMAIN,sf16-static.i18n-pglstatp.com
 
+# ===== 番茄小说 / 红果短剧 =====
+DOMAIN,activity-ag.awemeughun.com
+DOMAIN,sf3-ttcdn-tos.pstatp.com
+DOMAIN-REGEX,novelapp\.ixigua\.com$
+DOMAIN-REGEX,default\.ixigua\.com$
+
 # ===== 腾讯系 =====
 DOMAIN-SUFFIX,bugly.qq.com
 DOMAIN-SUFFIX,e.qq.com
@@ -221,6 +235,8 @@ DOMAIN-SUFFIX,wxs.qq.com
 DOMAIN-REGEX,^oth\..*\.mdt\.qq\.com$
 DOMAIN,adsmind.apdcdn.tc.qq.com
 DOMAIN,aegis.qq.com
+DOMAIN,api.iegadp.qq.com
+DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net
 DOMAIN,badjs.weixinbridge.com
 DOMAIN,btrace.qq.com
 DOMAIN,btrace.video.qq.com
@@ -282,6 +298,8 @@ DOMAIN,mobads.baidu.com
 DOMAIN,sofire.baidu.com
 DOMAIN,techain.baidu.com
 DOMAIN,worldwide.sogou.com
+DOMAIN,sp1.baidu.com
+DOMAIN-REGEX,^nadvideo[0-5]?\.baidu\.com$
 
 # ===== 京东 / 美团 / 拼多多 / 携程 / 滴滴 =====
 DOMAIN,catfront.dianping.com
@@ -381,22 +399,30 @@ DOMAIN,bat.bing.com
 DOMAIN,browser.events.data.msn.com
 DOMAIN,c.msn.com
 
-# ===== 垂直 App =====
+# ===== 垂直 App：墨迹天气 =====
 DOMAIN-REGEX,^mcs.*\.api\.moweather\.com$
 DOMAIN,adl.api.moweather.com
+
+# ===== 垂直 App：车来了 =====
 DOMAIN,adx.sogaha.cn
 DOMAIN,adx.yg84.com
 DOMAIN,atrace.chelaile.net.cn
 DOMAIN,ctrace.sogaha.cn
+
+# ===== 垂直 App：PandaBus =====
 DOMAIN-SUFFIX,tobidad.cn
 DOMAIN-REGEX,^adapi\.pandabus\..+$
 DOMAIN-REGEX,^deviceconfig\.pandabus\..+$
+
+# ===== 垂直 App：航旅纵横 =====
 DOMAIN,sensors.umetrip.com.cn
 
-# ===== 其他遥测与未归属 =====
+# ===== 其他应用遥测 =====
 DOMAIN,collector.github.com
 DOMAIN,events.mapbox.com
 DOMAIN,metrics.roblox.com
+
+# ===== 未归属 / 来源不明 =====
 DOMAIN-SUFFIX,wmzfylgdsz.com
 DOMAIN,b.qchannel03.cn
 DOMAIN,cn.s.50union.com
@@ -411,9 +437,9 @@ DOMAIN,syh-imp.cdnjtzy.com
 DOMAIN,yumao.puata.info
 DOMAIN,ad.12306.cn
 
-# ===== 火山 ======
+# ===== 火山 =====
 DOMAIN,tobapplog.volceapplog.com
 DOMAIN,toblog.volceapplog.com
 
-# ===== spotify =====
+# ===== Spotify =====
 DOMAIN,aet.spotify.com
