@@ -1,6 +1,6 @@
 # 描述: 只含通配符/关键字的部分
-# 更新时间: 2026-12-29 10:52:32 (UTC+8)
-# 规则数量: 931
+# 更新时间: 2026-12-30 09:16:30 (UTC+8)
+# 规则数量: 933
 # 用法: Shadowrocket: RULE-SET,<本文件URL>,REJECT
 DOMAIN-KEYWORD,.24log.
 DOMAIN-KEYWORD,.aan.amazon.
@@ -402,6 +402,7 @@ DOMAIN-WILDCARD,*.tnc-va*.capcutapi.com
 DOMAIN-WILDCARD,*.tnc16-*.byteoversea.com
 DOMAIN-WILDCARD,*.tnc16-*.hypic.com
 DOMAIN-WILDCARD,*.tr.*.espmp-*fr.net
+DOMAIN-WILDCARD,*.tra-*.free-reels.com
 DOMAIN-WILDCARD,*.trace-*.free-reels.com
 DOMAIN-WILDCARD,*.trace-*.hungrypanda.co
 DOMAIN-WILDCARD,*.track-*.hungrypanda.co
@@ -873,6 +874,7 @@ DOMAIN-WILDCARD,tnc-va*.capcutapi.com
 DOMAIN-WILDCARD,tnc16-*.byteoversea.com
 DOMAIN-WILDCARD,tnc16-*.hypic.com
 DOMAIN-WILDCARD,tr.*.espmp-*fr.net
+DOMAIN-WILDCARD,tra-*.free-reels.com
 DOMAIN-WILDCARD,trace-*.free-reels.com
 DOMAIN-WILDCARD,trace-*.hungrypanda.co
 DOMAIN-WILDCARD,track-*.hungrypanda.co
